@@ -1,6 +1,6 @@
 package dev.trajano.event_ticketing.dto.ticket_sector;
 
-import dev.trajano.event_ticketing_platform.enums.DiscountType;
+import dev.trajano.event_ticketing.enums.DiscountType;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

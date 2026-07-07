@@ -1,6 +1,6 @@
 package dev.trajano.event_ticketing.exception.handler;
 
-import dev.trajano.event_ticketing_platform.exception.*;
+import dev.trajano.event_ticketing.exception.*;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;

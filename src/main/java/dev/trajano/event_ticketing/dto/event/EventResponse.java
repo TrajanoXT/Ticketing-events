@@ -1,7 +1,7 @@
 package dev.trajano.event_ticketing.dto.event;
 
-import dev.trajano.event_ticketing_platform.dto.ticket_sector.TicketSectorResponse;
-import dev.trajano.event_ticketing_platform.enums.StatusEvent;
+import dev.trajano.event_ticketing.dto.ticket_sector.TicketSectorResponse;
+import dev.trajano.event_ticketing.enums.StatusEvent;
 
 import java.time.LocalDateTime;
 import java.util.List;

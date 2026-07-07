@@ -1,6 +1,6 @@
 package dev.trajano.event_ticketing.config;
 
-import dev.trajano.event_ticketing_platform.security.JwtAuthenticationFilter;
+import dev.trajano.event_ticketing.security.JwtAuthenticationFilter;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

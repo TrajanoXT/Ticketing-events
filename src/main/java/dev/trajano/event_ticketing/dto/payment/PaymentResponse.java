@@ -1,6 +1,6 @@
 package dev.trajano.event_ticketing.dto.payment;
 
-import dev.trajano.event_ticketing_platform.enums.*;
+import dev.trajano.event_ticketing.enums.*;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

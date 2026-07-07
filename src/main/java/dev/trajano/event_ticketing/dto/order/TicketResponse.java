@@ -1,6 +1,6 @@
 package dev.trajano.event_ticketing.dto.order;
 
-import dev.trajano.event_ticketing_platform.enums.StatusTicket;
+import dev.trajano.event_ticketing.enums.StatusTicket;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
