@@ -1,7 +1,7 @@
 package dev.trajano.event_ticketing.mapper;
 
-import dev.trajano.event_ticketing_platform.database.model.Checkin;
-import dev.trajano.event_ticketing_platform.dto.checkin.CheckinResponse;
+import dev.trajano.event_ticketing.database.model.Checkin;
+import dev.trajano.event_ticketing.dto.checkin.CheckinResponse;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 

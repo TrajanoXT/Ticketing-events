@@ -1,9 +1,9 @@
 package dev.trajano.event_ticketing.mapper;
 
-import dev.trajano.event_ticketing_platform.database.model.User;
-import dev.trajano.event_ticketing_platform.dto.user.CreateUserRequest;
-import dev.trajano.event_ticketing_platform.dto.user.UserResponse;
-import dev.trajano.event_ticketing_platform.enums.Role;
+import dev.trajano.event_ticketing.database.model.User;
+import dev.trajano.event_ticketing.dto.user.CreateUserRequest;
+import dev.trajano.event_ticketing.dto.user.UserResponse;
+import dev.trajano.event_ticketing.enums.Role;
 import org.springframework.stereotype.Component;
 
 import java.util.Set;

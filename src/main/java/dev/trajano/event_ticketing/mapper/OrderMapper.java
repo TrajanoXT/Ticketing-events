@@ -1,11 +1,11 @@
 package dev.trajano.event_ticketing.mapper;
 
-import dev.trajano.event_ticketing_platform.database.model.Order;
-import dev.trajano.event_ticketing_platform.database.model.Ticket;
-import dev.trajano.event_ticketing_platform.database.model.User;
-import dev.trajano.event_ticketing_platform.dto.order.OrderRequest;
-import dev.trajano.event_ticketing_platform.dto.order.OrderResponse;
-import dev.trajano.event_ticketing_platform.dto.order.TicketResponse;
+import dev.trajano.event_ticketing.database.model.Order;
+import dev.trajano.event_ticketing.database.model.Ticket;
+import dev.trajano.event_ticketing.database.model.User;
+import dev.trajano.event_ticketing.dto.order.OrderRequest;
+import dev.trajano.event_ticketing.dto.order.OrderResponse;
+import dev.trajano.event_ticketing.dto.order.TicketResponse;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 

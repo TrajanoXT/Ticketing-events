@@ -1,9 +1,9 @@
 package dev.trajano.event_ticketing.mapper;
 
-import dev.trajano.event_ticketing_platform.database.model.ProfileOrganizer;
-import dev.trajano.event_ticketing_platform.database.model.User;
-import dev.trajano.event_ticketing_platform.dto.profile_organizer.ProfileOrganizerRequest;
-import dev.trajano.event_ticketing_platform.dto.profile_organizer.ProfileOrganizerResponse;
+import dev.trajano.event_ticketing.database.model.ProfileOrganizer;
+import dev.trajano.event_ticketing.database.model.User;
+import dev.trajano.event_ticketing.dto.profile_organizer.ProfileOrganizerRequest;
+import dev.trajano.event_ticketing.dto.profile_organizer.ProfileOrganizerResponse;
 import org.springframework.stereotype.Component;
 
 @Component

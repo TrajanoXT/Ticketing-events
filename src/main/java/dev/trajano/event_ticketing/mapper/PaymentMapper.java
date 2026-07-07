@@ -1,9 +1,9 @@
 package dev.trajano.event_ticketing.mapper;
 
-import dev.trajano.event_ticketing_platform.database.model.Order;
-import dev.trajano.event_ticketing_platform.database.model.Payment;
-import dev.trajano.event_ticketing_platform.dto.payment.PaymentRequest;
-import dev.trajano.event_ticketing_platform.dto.payment.PaymentResponse;
+import dev.trajano.event_ticketing.database.model.Order;
+import dev.trajano.event_ticketing.database.model.Payment;
+import dev.trajano.event_ticketing.dto.payment.PaymentRequest;
+import dev.trajano.event_ticketing.dto.payment.PaymentResponse;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 
