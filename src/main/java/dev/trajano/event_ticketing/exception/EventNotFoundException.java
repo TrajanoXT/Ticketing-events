@@ -1,0 +1,7 @@
+package dev.trajano.event_ticketing.exception;
+
+public class EventNotFoundException extends RuntimeException {
+    public EventNotFoundException(String message) {
+        super(message);
+    }
+}
